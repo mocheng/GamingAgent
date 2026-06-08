@@ -143,6 +143,7 @@ def main_loop(api_provider, model_name, modality, thinking, num_threads, no_crit
                             thinking=str2bool(thinking),
                             modality=modality,
                             level=level,
+                            step = step_count,
                             critic_feedback = critic_feedback
                         )
                     )

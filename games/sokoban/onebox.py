@@ -33,7 +33,8 @@ def agent():
 
     main_loop(
         api_provider = 'gemini',
-        model_name  = 'gemini-2.5-flash-preview-04-17',
+        model_name  = 'gemini-2.5-flash',
+        # model_name  = 'gemini-2.5-flash-preview-04-17',
         # model_name = 'gemini-2.5-pro-exp-03-25',
         num_threads = 1,
         thinking = True,
